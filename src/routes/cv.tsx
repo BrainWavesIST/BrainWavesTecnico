@@ -53,7 +53,7 @@ const projects = [
   {
     name: "Shaping the Future",
     funder: "Instituto Superior Técnico & Banco Santander",
-    desc: "A programme for Assistant Professors and Researchers in their probationary period, promoting full integration into Técnico's academic life and conveying the institution's ethical values and good practices. It combines mentoring and monitoring, access to start-up funds including funding for equipment and for a sabbatical period abroad, training activities, and classroom support.",
+    desc: "A programme for Assistant Professors and Researchers in tenure track, promoting full integration into Técnico's academic life and conveying the institution's ethical values and good practices. It combines mentoring and monitoring, access to start-up funds including funding for equipment and for a sabbatical period abroad, training activities, and classroom support.",
     link: "https://shapingthefuture.tecnico.ulisboa.pt/en/",
     linkLabel: "Read more",
     logos: [tecnicoLogo, santanderLogo],
@@ -91,7 +91,7 @@ function CvPage() {
           <div className="glass-card p-6">
             <h2 className="font-display text-xl font-semibold">Curriculum Vitae</h2>
             <p className="mt-2 text-sm text-muted-foreground">
-              Joana Cabral (MSc Biomedical Engineering, PhD Computational Neuroscience) is Assistant Professor in the Department of Bioengineering at Instituto Superior Técnico (IST), Universidade de Lisboa, where she holds a tenure track position under the FCT Tenure+ Programme. She leads her team at the Evolutionary Systems and Biomedical Engineering Lab (LaSEEB). Her research focuses on understanding the neural mechanisms underlying large-scale brain dynamics, with emphasis on how oscillatory brain dynamics organise functional brain networks across states of health and disease. She developed LEiDA (Leading Eigenvector Dynamics Analysis), a method used by over 50 research groups worldwide, and the Metastable Oscillatory Modes (MOMs) framework. She was awarded the L'Oréal UNESCO Award for Women in Science (Portugal) in 2019, and has authored over 70 peer-reviewed publications.
+              Joana Cabral (MSc Biomedical Engineering, PhD Computational Neuroscience) is Assistant Professor at the Department of Bioengineering (DBE) and Principal Investigator at the Institute for Systems and Robotics (ISR-Lisboa/LARSyS), Instituto Superior Técnico (IST), Universidade de Lisboa, where she holds a tenure track position under the FCT Tenure+ Programme. She leads her team at the Laboratory of Systems Engineering and Emerging Biotechnologies (LaSEEB). Her research focuses on understanding the neural mechanisms underlying large-scale brain dynamics, with emphasis on how oscillatory brain dynamics organise functional brain networks across states of health and disease. She developed LEiDA (Leading Eigenvector Dynamics Analysis), a method used by over 50 research groups worldwide, and the Metastable Oscillatory Modes (MOMs) framework. She was awarded the L'Oréal UNESCO Award for Women in Science (Portugal) in 2019, and has authored over 80 peer-reviewed publications, having been invited as keynote speaker at international meetings and supervised over 20 students at MSc and PhD level across multiple institutions.
             </p>
             <a href={cvPdf} download className="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground">
               <Download className="h-4 w-4" /> Download full CV (PDF)
