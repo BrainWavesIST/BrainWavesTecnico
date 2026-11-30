@@ -136,6 +136,11 @@ const masterStudents: Member[] = [
     role: "Master Student",
     bio: "Master's thesis: \"Conscious Detection of Prediction Errors Across Rhythmic Contexts\", developed in collaboration with Prof. Mattia Rosso at the Centre for Music in the Brain, Aarhus University, Denmark.",
   },
+  {
+    name: "Yu Irie",
+    role: "Master Student",
+    bio: "Master's thesis: \"Diagnosing Spurious Attractors in Dynamical Models Fitted to Partially Observed Neural Recordings\", developed in collaboration with Prof. Daniel Durstewitz at the Central Institute of Mental Health (CIMH), Heidelberg University, Mannheim, Germany.",
+  },
 ];
 
 const former: Member[] = [
