@@ -43,7 +43,7 @@ function Index() {
             </p>
             <p className="mt-4 max-w-xl text-base text-muted-foreground">
               The BrainWaves research group, led by Joana Cabral, is part of the{" "}
-              <InlineLink href="https://www.laseeb.org/">Evolutionary Systems and Biomedical Engineering Lab (LaSEEB)</InlineLink>,
+              <InlineLink href="https://www.laseeb.org/">Laboratory of Systems Engineering and Emerging Biotechnologies (LaSEEB)</InlineLink>,
               at the <InlineLink href="https://tecnico.ulisboa.pt/en/about-tecnico/">Instituto Superior Técnico (IST)</InlineLink>,
               the engineering school of the{" "}
               <InlineLink href="https://www.ulisboa.pt/en/info/welcome-ulisboa">University of Lisbon</InlineLink>. It is
